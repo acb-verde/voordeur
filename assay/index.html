@@ -463,6 +463,20 @@
   .cover i.off{ background:transparent; border:1px solid var(--line); }
 
   .manuals{ display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+  .manuals-note{ margin:10px 0 0; font-size:13px; line-height:1.5; color:var(--ink-soft); }
+  .register{ list-style:none; margin:12px 0 0; padding:0;
+    font-family:var(--f-mono); font-size:11px; line-height:1.75; }
+  .register li{ display:flex; gap:8px; align-items:baseline; padding:3px 0;
+    border-top:1px solid color-mix(in srgb, var(--line) 55%, transparent); }
+  .register .rg-nr{ color:var(--ink-faint); min-width:1.5em; }
+  .register .rg-naam{ flex:1; color:var(--ink); }
+  .register .rg-v{ color:var(--ink-faint); white-space:nowrap; }
+  .register .rg-p{ color:var(--ink-faint); white-space:nowrap; min-width:4.8em; text-align:right; }
+  @media (min-width:720px){
+    .register{ display:grid; grid-auto-flow:column; grid-template-rows:repeat(7,auto); column-gap:24px; }
+    .register li:nth-child(1), .register li:nth-child(8){ border-top:0; }
+  }
+  @media (max-width:719px){ .register li:first-child{ border-top:0; } }
   .manual-chip{
     display:inline-flex; align-items:center; gap:7px;
     font-family:var(--f-mono); font-size:11.5px; font-weight:500;
@@ -689,12 +703,29 @@
             <span class="tool-status"><span class="s-dot"></span>naslag</span>
           </div>
         </div>
+        <p class="manuals-note">Dertien manuals, 26 PDF’s, 669 pagina’s — elke manual in het Nederlands en het Engels. De bestanden staan achter de inlog.</p>
+        <ul class="register">
+          <li><span class="rg-nr">01</span><span class="rg-naam">AVG Artikelmanual</span><span class="rg-v">v1.1 · 26-11</span><span class="rg-p">24 / 22 p.</span></li>
+          <li><span class="rg-nr">02</span><span class="rg-naam">AI-verordening</span><span class="rg-v">v1.2 · 28-11</span><span class="rg-p">27 / 24 p.</span></li>
+          <li><span class="rg-nr">03</span><span class="rg-naam">AMLR</span><span class="rg-v">v1.2 · 28-11</span><span class="rg-p">20 / 18 p.</span></li>
+          <li><span class="rg-nr">04</span><span class="rg-naam">NIS2</span><span class="rg-v">v1.2 · 28-11</span><span class="rg-p">14 / 14 p.</span></li>
+          <li><span class="rg-nr">05</span><span class="rg-naam">Sancties</span><span class="rg-v">v1.4 · 29-11</span><span class="rg-p">29 / 27 p.</span></li>
+          <li><span class="rg-nr">06</span><span class="rg-naam">Awb</span><span class="rg-v">v0.2 · 29-11</span><span class="rg-p">18 / 17 p.</span></li>
+          <li><span class="rg-nr">07</span><span class="rg-naam">UAVG</span><span class="rg-v">v0.1 · 29-11</span><span class="rg-p">26 / 24 p.</span></li>
+          <li><span class="rg-nr">08</span><span class="rg-naam">LED 2016/680</span><span class="rg-v">v0.1 · 29-11</span><span class="rg-p">46 / 41 p.</span></li>
+          <li><span class="rg-nr">09</span><span class="rg-naam">Privacy × AML/TF</span><span class="rg-v">v1.2 · 28-11</span><span class="rg-p">33 / 30 p.</span></li>
+          <li><span class="rg-nr">10</span><span class="rg-naam">Privacy × Openbaarheid</span><span class="rg-v">v0.5 · 30-11</span><span class="rg-p">24 / 22 p.</span></li>
+          <li><span class="rg-nr">11</span><span class="rg-naam">Privacy × Cyber</span><span class="rg-v">v0.5 · 29-11</span><span class="rg-p">29 / 26 p.</span></li>
+          <li><span class="rg-nr">12</span><span class="rg-naam">AI × Privacy</span><span class="rg-v">v0.8 · 29-11</span><span class="rg-p">35 / 31 p.</span></li>
+          <li><span class="rg-nr">13</span><span class="rg-naam">Cyber × AI</span><span class="rg-v">v0.3 · 27-11</span><span class="rg-p">25 / 23 p.</span></li>
+        </ul>
         <div class="manuals">
           <a class="manual-chip" style="--d:var(--d-privacy)" href="https://claude.ai/artifact/4cqwfaqE6LxbqAk84J864b" target="_blank" rel="noopener noreferrer">AVG + UAVG</a>
           <a class="manual-chip" style="--d:var(--d-ai)" href="https://claude.ai/artifact/HBqVkfh8PCeL3axPvjRfqh" target="_blank" rel="noopener noreferrer">AI Act</a>
           <a class="manual-chip" style="--d:var(--d-aml)" href="https://claude.ai/artifact/BhDBgWaHUwAHQ3qECpdy7y" target="_blank" rel="noopener noreferrer">AMLR</a>
           <a class="manual-chip" style="--d:var(--d-sanctions)" href="https://claude.ai/artifact/XLJfLaQETh222aQWwqfPCa" target="_blank" rel="noopener noreferrer">Sancties</a>
           <a class="manual-chip" style="--d:var(--d-cyber)" href="https://claude.ai/artifact/VXGxkM9zt3FN5w74tC8fBs" target="_blank" rel="noopener noreferrer">NIS2</a>
+          <a class="manual-chip" style="--d:var(--ink)" href="https://zee.2becology.nl" target="_blank" rel="noopener noreferrer">Nextcloud</a>
         </div>
       </div>
       <a class="tool" href="https://claude.ai/artifact/NLCv5S7iw3R7mNUAMcZKB7" target="_blank" rel="noopener noreferrer">
@@ -913,7 +944,12 @@
       "Reference per article: the rule, where it goes wrong, the cross-link and a reflection question. This is also where you add your own notes.",
     "werkwijze · 8 grepen": "method · 8 moves",
     "Hoe je Claude inzet bij onderzoek: wat je er nooit in stopt, de acht grepen, de vaste volgorde en het logboek. Geldt voor alle vijf domeinen.":
-      "How to put Claude to work in research: what you never put into it, the eight moves, the fixed order and the logbook. Applies to all five domains."
+      "How to put Claude to work in research: what you never put into it, the eight moves, the fixed order and the logbook. Applies to all five domains.",
+    "Dertien manuals, 26 PDF’s, 669 pagina’s — elke manual in het Nederlands en het Engels. De bestanden staan achter de inlog.":
+      "Thirteen manuals, 26 PDFs, 669 pages — each manual in Dutch and English. The files sit behind the login.",
+    "AVG Artikelmanual": "GDPR Article Manual",
+    "AI-verordening": "AI Act",
+    "Privacy × Openbaarheid": "Privacy × Public access"
   };
 
   var wrap = document.querySelector('.wrap');
